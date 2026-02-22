@@ -77,12 +77,9 @@ Single-file firmware for a Wemos D1 Mini that runs as an access-point web dashbo
 
 ## Schematic image
 
-The repository include a schematic image file named **`circuit_image.png`**.
+The repository includes a schematic image file named **`circuit_image.png`**.
 
-```md
-![Circuit schematic](https://raw.githubusercontent.com/gilangpps/Bex-7386-Smart-Corner/main/circuit_image.png)
-```
-
+![Circuit schematic](circuit_image.png)
 
 
 ---
