@@ -7,7 +7,7 @@ Single-file firmware for a Wemos D1 Mini that runs as an access-point web dashbo
 ---
 
 ## Contents
-- `SmartHome_DHT11_Wemos_D1Mini_AP_DS3231_SSD1306_SetTime_Combined_Full.ino` — main sketch
+- `mainxx.ino` — main sketch (all update are separated on each patches)
 - `README.md` — this file
 - `circuit_image.png` — schematic image 
 
@@ -162,4 +162,5 @@ MIT — do what you want with it. Attribution appreciated but not mandatory.
 Original single-file sketch and UI by the project author. ASCII schematic generated for README. Stay 73.86%!
 
 ---
+
 
