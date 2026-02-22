@@ -80,7 +80,7 @@ Single-file firmware for a Wemos D1 Mini that runs as an access-point web dashbo
 The repository include a schematic image file named **`circuit_image.png`**.
 
 ```md
-![Circuit schematic](circuit_image.png)
+![Circuit schematic](./circuit_image.png)
 ```
 
 
