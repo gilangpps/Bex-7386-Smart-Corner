@@ -77,6 +77,14 @@ Single-file firmware for a Wemos D1 Mini that runs as an access-point web dashbo
 
 ---
 
+## Schematic image
+
+The repository includes a schematic image file named **`circuit_image.png`**.
+
+![Circuit schematic](circuit_image.png)
+
+---
+
 ## Required libraries
 Install via Arduino Library Manager or PlatformIO:
 - `ESP8266WiFi`
@@ -95,7 +103,7 @@ Open the `main14.ino` file and edit the top-level config:
 
 ```cpp
 const char* AP_SSID = "BEX Mini-TechLab";
-const char* AP_PASS = "04012025"; // >= 8 chars
+const char* AP_PASS = "yourpassid"; // >= 8 chars
 ```
 
 Adjust brightness defaults or schedule logic in the sketch if desired.

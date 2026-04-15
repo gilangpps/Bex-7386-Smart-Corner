@@ -39,7 +39,7 @@
 
 // ===== USER CONFIG =====
 const char* AP_SSID = "BEX Mini-TechLab";
-const char* AP_PASS = "04012025";   // >=8 chars
+const char* AP_PASS = "yourpassid";   // >=8 chars
 
 // OLED config (128x32)
 #define SCREEN_WIDTH 128
